@@ -14,6 +14,7 @@ const defaultData = { paragraphs: [] };
 const adapter = new JSONFile('db.json');
 const db = new Low(adapter, defaultData);
 
+await db.read();
 // to parse json info from request body
 app.use(express.json());
 
